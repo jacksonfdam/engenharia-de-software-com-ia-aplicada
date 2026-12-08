@@ -60,6 +60,7 @@
     "node": "> 20.0.0"
   },
   "overrides": {
-    "cross-spawn": "7.1.1"
+    "cross-spawn": "7.1.1",
+    "websocket-driver": "0.8.3"
   }
 }
