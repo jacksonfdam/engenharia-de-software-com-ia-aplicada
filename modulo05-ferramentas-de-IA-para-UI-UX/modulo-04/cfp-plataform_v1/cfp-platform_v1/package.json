@@ -80,6 +80,7 @@
     "websocket-driver": "0.8.3",
     "tar": "8.1.5",
     "undici": "8.14.1",
-    "http-proxy-middleware": "2.0.12"
+    "http-proxy-middleware": "2.0.12",
+    "node-forge": "1.4.4"
   }
 }
