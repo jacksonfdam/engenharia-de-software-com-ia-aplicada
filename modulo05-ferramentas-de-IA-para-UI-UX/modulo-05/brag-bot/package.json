@@ -61,6 +61,7 @@
     "node-forge": "1.4.4",
     "ws": "8.23.1",
     "glob": "15.0.2",
-    "@opentelemetry/instrumentation-http": "0.302.0"
+    "@opentelemetry/instrumentation-http": "0.302.0",
+    "fast-xml-parser": "5.12.1"
   }
 }
