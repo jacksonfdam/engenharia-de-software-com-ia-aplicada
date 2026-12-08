@@ -35,7 +35,7 @@
     "eslint-plugin-import": "^2.20.2",
     "exports-loader": "^0.6.3",
     "file-loader": "^0.10.0",
-    "glob": "^7.1.6",
+    "glob": "15.0.2",
     "gsap": "^1.20.6",
     "gulp": "^4.0.2",
     "gulp-connect": "^5.7.0",
