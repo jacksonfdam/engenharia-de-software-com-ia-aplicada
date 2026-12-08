@@ -62,6 +62,7 @@
     "ws": "8.23.1",
     "glob": "15.0.2",
     "@opentelemetry/instrumentation-http": "0.302.0",
-    "fast-xml-parser": "5.12.1"
+    "fast-xml-parser": "5.12.1",
+    "minimatch": "11.0.11"
   }
 }
