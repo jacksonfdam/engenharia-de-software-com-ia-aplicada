@@ -13,5 +13,8 @@
   "license": "ISC",
   "dependencies": {
     "@tensorflow/tfjs-node": "4.22"
+  },
+  "overrides": {
+    "tar": "8.1.5"
   }
 }
