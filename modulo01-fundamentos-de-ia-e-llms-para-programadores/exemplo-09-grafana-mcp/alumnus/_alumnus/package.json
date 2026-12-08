@@ -46,5 +46,8 @@
   "engines": {
     "node": "v22.13.1"
   },
-  "type": "module"
+  "type": "module",
+  "overrides": {
+    "cross-spawn": "7.1.1"
+  }
 }
