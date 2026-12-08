@@ -82,6 +82,7 @@
     "undici": "8.14.1",
     "http-proxy-middleware": "2.0.12",
     "node-forge": "1.4.4",
-    "multer": "2.5.0"
+    "multer": "2.5.0",
+    "ws": "8.23.1"
   }
 }
